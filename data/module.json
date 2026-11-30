@@ -1,0 +1,13 @@
+{
+  "package": "ON1 Photo RAW MAX 2026",
+  "version": "v3.0.7",
+  "buildId": "26b4450a",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
